@@ -1,0 +1,29 @@
+# Sensitive evidence — never commit
+*.pcap
+*.pcapng
+*.eml
+*.msg
+evidence/raw/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python (in case detection tooling is added)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Logs
+*.log
